@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body{
+    height: 100%;
+    background: linear-gradient(rgb(68, 85, 87), rgb(54, 94, 100));
+    display: flex;
+    justify-content: center;
+    font-family: serif;
+}
+.container{
+    background: linear-gradient(rgb(4, 71, 4), rgb(52, 92, 52));
+}
+.capsule{
+    background-color: rgb(1, 72, 1);
+}
+.big_capsule::-webkit-scrollbar{
+width: 20px;
+color: black;
+}
